@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>लॉगिन - SkillKamao</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { min-height: 100vh; display: flex; justify-content: center; align-items: center; background: linear-gradient(135deg, #5b3df5, #8e6bff); }
+    .box { background: #fff; padding: 40px; border-radius: 16px; width: 360px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+    .box h2 { text-align: center; color: #5b3df5; margin-bottom: 6px; }
+    .box p.sub { text-align: center; color: #666; margin-bottom: 24px; font-size: 14px; }
+    label { font-size: 14px; font-weight: bold; }
+    input, select { width: 100%; padding: 11px; margin: 6px 0 16px; border: 1px solid #ccc; border-radius: 8px; font-size: 15px; }
+    button { width: 100%; padding: 12px; background: #5b3df5; color: #fff; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; }
+    button:hover { background: #4a2fd6; }
+    .back { display: block; text-align: center; margin-top: 16px; color: #5b3df5; text-decoration: none; font-size: 14px; }
+    #msg { text-align: center; margin-top: 14px; color: green; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2>SkillKamao</h2>
+    <p class="sub">अपने अकाउंट में लॉगिन करें</p>
+
+    <form id="loginForm">
+      <label>ईमेल</label>
+      <input type="email" placeholder="आपका ईमेल" required>
+
+      <label>पासवर्ड</label>
+      <input type="password" placeholder="आपका पासवर्ड" required>
+
+      <label>आपकी स्किल</label>
+      <select>
+        <option>वीडियो एडिटिंग</option>
+      </select>
+
+      <button type="submit">लॉगिन करें</button>
+    </form>
+
+    <p id="msg"></p>
+    <a href="index.html" class="back">← होम पेज पर वापस जाएँ</a>
+  </div>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('msg').textContent = 'लॉगिन सफल! (यह सिर्फ़ डेमो है)';
+    });
+  </script>
+
+</body>
+</html>
